@@ -9,6 +9,8 @@ What changed in each version of [Omnideck](https://play.google.com/store/apps/de
 - Per-app behaviour for the button and Edge swipe (Pro): pick apps separately for each behaviour and see every app's behaviour on one page. Edge swipe can now also let touches through in the apps you pick.
 - Floating buttons on the lock screen (Pro): show a button everywhere, only on the lock screen or only when unlocked, and give it its own look and gestures there. Opening the Deck or an app asks you to unlock first. Needs the accessibility service.
 - Widgets panel (Pro): full-screen pages of widgets, over the lock screen or any app - open it with a button or edge gesture, an Omnideck action, Bottom notifications or an automation app, or every time the screen turns on. Swipe between pages; a widget that opens an app asks you to unlock first.
+- Media volume and Brightness sliders for the Action wheel (Pro): rest your finger on one and slide up or down to adjust it in the same swipe, or lift on it to adjust it on screen. Its hold time and what happens with adaptive brightness are in the wheel editor.
+- The Widgets panel now shows list widgets, like a calendar's agenda, up to date as soon as it opens.
 
 ## 3.4
 
