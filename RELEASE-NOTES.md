@@ -2,6 +2,12 @@
 
 What changed in each version of [Omnideck](https://play.google.com/store/apps/details?id=com.omnideck.app), newest first. The same text as the app's What's new page.
 
+## 3.5.1
+
+- The Action wheel of a floating button keeps its layout near a screen edge, also when the button is snapped. A ring that does not fit becomes one arc round the button, with its actions in the same order (the icons get a little smaller when there is not enough room), instead of scattering the ones that did not fit. The wheel editor has a new Preview to see the wheel as a button snapped to the bottom edge or in a corner opens it.
+- Your own Action wheel layouts for a snapped button (Pro): in the wheel editor, set When snapped to My layouts and arrange one layout along an edge and one for a corner, each with its own icon size and spacing (they start as a copy of the automatic arcs). The edge layout is used when the whole half wheel fits next to the button, the corner one otherwise, mirrored on the other edges and corners.
+- Clear all actions in the Action wheel editor empties every slot of the wheel at once (after a confirmation). While you edit a snapped layout, it clears only that layout.
+
 ## 3.5
 
 - Floating buttons no longer creep up or sideways after turning the phone: turning it back always returns a button exactly to where you put it.

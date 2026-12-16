@@ -27,15 +27,11 @@ It is built to be fast, tidy, and completely yours.
 ---
 
 <!-- whats-new:start -->
-## 🆕 What's new in 3.5
+## 🆕 What's new in 3.5.1
 
-- Floating buttons no longer creep up or sideways after turning the phone: turning it back always returns a button exactly to where you put it.
-- Let taps through (Pro): a tap on a floating button or an edge strip can go to the app below while swipes keep working - set it as the Tap action, or only in the apps you pick. Needs the accessibility service.
-- Per-app behaviour for the button and Edge swipe (Pro): pick apps separately for each behaviour and see every app's behaviour on one page. Edge swipe can now also let touches through in the apps you pick.
-- Floating buttons on the lock screen (Pro): show a button everywhere, only on the lock screen or only when unlocked, and give it its own look and gestures there. Opening the Deck or an app asks you to unlock first. Needs the accessibility service.
-- Widgets panel (Pro): full-screen pages of widgets, over the lock screen or any app - open it with a button or edge gesture, an Omnideck action, Bottom notifications or an automation app, or every time the screen turns on. Swipe between pages; a widget that opens an app asks you to unlock first.
-- Media volume and Brightness sliders for the Action wheel (Pro): rest your finger on one and slide up or down to adjust it in the same swipe, or lift on it to adjust it on screen. Its hold time and what happens with adaptive brightness are in the wheel editor.
-- The Widgets panel now shows list widgets, like a calendar's agenda, up to date as soon as it opens.
+- The Action wheel of a floating button keeps its layout near a screen edge, also when the button is snapped. A ring that does not fit becomes one arc round the button, with its actions in the same order (the icons get a little smaller when there is not enough room), instead of scattering the ones that did not fit. The wheel editor has a new Preview to see the wheel as a button snapped to the bottom edge or in a corner opens it.
+- Your own Action wheel layouts for a snapped button (Pro): in the wheel editor, set When snapped to My layouts and arrange one layout along an edge and one for a corner, each with its own icon size and spacing (they start as a copy of the automatic arcs). The edge layout is used when the whole half wheel fits next to the button, the corner one otherwise, mirrored on the other edges and corners.
+- Clear all actions in the Action wheel editor empties every slot of the wheel at once (after a confirmation). While you edit a snapped layout, it clears only that layout.
 
 [All release notes](RELEASE-NOTES.md)
 <!-- whats-new:end -->
@@ -138,7 +134,7 @@ Settings > Triggers has a page each for the **Button**, **Edge swipe** and **Ico
 - **A movable floating button** - snap it to an edge (half hidden, above the navigation bar), fling it, choose a different shape when snapped, and let it rotate with the screen or stay put - turning the phone back always returns it exactly to its spot. Lock its position, or choose how long you hold before it can be dragged.
 - **Buttons on the lock screen** - show each button everywhere, only on the lock screen or only when unlocked, and give it its own look, gestures and position there. Media, volume, torch and similar actions run at once; opening the Deck or an app asks you to unlock first.
 - **Let taps through** - a tap on a floating button or an edge strip can go to the app below while its swipes keep working: set it as the Tap action, or only in the apps you pick.
-- **The Action wheel** - swipe from the floating button or an edge (or tap a strip), slide onto one of the actions around your finger and lift to run it. It opens at your finger or at a fixed spot, with its own opacity. Pick the actions, icons and names in its own editor; each edge strip can have its own wheel.
+- **The Action wheel** - swipe from the floating button or an edge (or tap a strip), slide onto one of the actions around your finger and lift to run it. It opens at your finger or at a fixed spot, with its own opacity. Near a screen edge (or with the button snapped) a ring that does not fit becomes one arc round the button, its actions in the same order, and the editor previews the wheel as a snapped button opens it. Or give a snapped button two layouts of your own, one along an edge and one for a corner, each with its own icon size and spacing, mirrored on the other edges and corners. Pick the actions, icons and names in its own editor, or clear them all at once; each edge strip can have its own wheel.
 - **Swipe-through launch** - keep your finger down after the Deck opens, slide onto an item and lift to open it. On or off for the button and for each edge pair.
 - **Automatic behaviour, per trigger** - for the button and for each edge pair: pick the apps separately for each behaviour (hide, let taps or touches through, and snap / unsnap the button) and see every app's behaviour on one page; hide it or let touches through in fullscreen apps; hide it in landscape.
 - **Home-screen icons for every Deck** - a left and a right icon per Deck, each opening its Deck or showing / hiding it.
